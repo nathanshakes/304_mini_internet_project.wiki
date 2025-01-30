@@ -1,4 +1,3 @@
-# Changes to Mini-Internet Platform
 ### start_304
 start_304 is a bash script used to start the 304 mini-internet. It preforms several actions before and after starting the mini-internet. The script checks that the necessary prerequisites are installed if not it will ask the user if they would like them installed. The script will then estimate the memory and CPU requirements based on the amount of ASes in the config files using the stats from the previous years runs and ensure that the system has enough specs to be able to handle the mini-internet. It’ll then make. The script will then start the mini-internet. Once the mini-internet has started it will run the save_304 script in a detached terminal. It will also remove all link speed controls so that there is no restrictions for lab 5. 
 
