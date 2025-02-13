@@ -65,10 +65,12 @@ Below is the description of each column:
 The l2_hosts.txt.extra file is used to connect a host to more then one network.
 Adding a host to this file will add it to an additional switch. The file should look like this.
 
+```
 C1                C2     C3     C4         C5      C6     C7    C8
 --------------------------------------------------------------------
 east-router	d_host	UNIV	MID	1000mbit   0ms    1ms    0
 west-router	d_host	UNIV	MID	1000mbit   0ms    1ms    0
+```
 
 :information_source: Observe that a host can be a VPN server, in which case its name must start with `vpn_`.
 >[!NOTE]
