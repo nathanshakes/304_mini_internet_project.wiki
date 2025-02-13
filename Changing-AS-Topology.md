@@ -1,0 +1,5 @@
+# Creating New AS Topology
+The mini-internet includes a script to create new AS topologies easily. This script is called generate_connections.py and is in the platform/utils/build_configs/ directory. 
+Firstly edit the python script changing the AREAS and CONFIGURABLE_PER_AREA variables at the top of the script to the desired number. AREAS * CONFIGURABLE_PER_AREA will be the total number of student ASes in the configuration.
+To create the topology files run the python script from the platform directory by running python3 utils/build_configs/generate_connections.py which will create AS_config.txt, aslevel_links.txt, aslevel_links_students.txt, and hijacks.txt files in the config directory. Hijacks will be empty in normal topology.
+Once you've created your new topology you can edit the AS_config.txt in the config directory to make changes to each AS. You can change a AS to a designated network attack AS by changing l3_routers.txt to l3_routers_attack.txt in the AS line that you want to change. You can change NoConfig to Config if you want a AS to be preconfigured from start-up.
