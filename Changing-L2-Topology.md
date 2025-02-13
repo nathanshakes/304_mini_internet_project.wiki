@@ -72,11 +72,6 @@ east-router	d_host	UNIV	MID	1000mbit   0ms    1ms    0
 west-router	d_host	UNIV	MID	1000mbit   0ms    1ms    0
 ```
 
-:information_source: Observe that a host can be a VPN server, in which case its name must start with `vpn_`.
->[!NOTE]
-> Observe that a host can be a VPN server, in which case its name must start with `vpn_`.
-In the example above, there are three VPNs (`vpn_1`, `vpn_2` and `vpn_3`), all in `DCN`.
-
 ## [`l2_links.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l2_links.txt)
 The last file describes the layer-2 topologies. Each line corresponds to a link between two switches.  
 The following table shows an example of such a configuration file.
