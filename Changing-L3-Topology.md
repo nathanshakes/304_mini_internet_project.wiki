@@ -5,9 +5,8 @@ The files `l3_routers.txt` and `l3_links.txt` describe the layer-3 topology.
 Besides the topology, additional parameters are set to different routers.
 We describe these two configuration files and their parameters in the following sections.
 The default configuration files shown below build the following L3 network:
-<p align="center">
-<img src="images/l3-network.png" width="600"/>
-</p>
+![](https://github.com/nathanshakes/304_mini_internet_project/blob/673a95efc8a9124a6109b53aa799eb001063fdb8/COMPX304%20Configs/Class%20Config%20-%2084AS's-60%20student%2C%2024%20teir1%20or%20stub/config/figures/COMPX304-25-A1-AS-layout.png)
+
 ## [`l3_routers.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l3_routers.txt)
 This file contains all the routers in the layer-3 topology.
 The following table shows an example of this configuration file. 
