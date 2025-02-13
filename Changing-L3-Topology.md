@@ -50,20 +50,21 @@ This is used to answer questions that require linux commands (such as configurin
 This file lists all the links in the layer-3 topology.
 The following table shows an example of this configuration file. 
 ```
- C1      C2       C3    C4
----------------------------
-ZURI	BASE	100000	20
-ZURI	GENE	100000	20
-ZURI    LUGA    100000	20
-ZURI	MUNI    10000 	100
-ZURI    VIEN    10000	100
-BASE    GENE    100000	20
-BASE    MUNI    10000 	100
-BASE    LYON    10000 	100
-GENE    LUGA    100000 	20
-GENE    LYON    10000   100
-LUGA    MILA    10000   100
-LUGA    VIEN    10000   100
+ C1      C2       C3    C4       C5
+---------------------------------------
+HAML	PARI	100mbit	0.1ms	0.1ms
+HAML    LOND    100mbit 1ms	1ms
+PARI	TRGA    100mbit 0.02ms	0.02ms 
+PARI    LOND    100mbit 0.02ms	0.02ms 
+PARI    NEWY    10mbit 	1ms	1ms
+PARI    ZURI    100mbit 0.05ms 	0.05ms 
+LOND    BOST    100mbit 10ms    10ms
+LOND    NEWY    10mbit 	0.1ms 	0.1ms
+TRGA    ZURI    1mbit 	0.1ms 	0.1ms
+NEWY    BOST    100mbit 0.01ms 	0.01ms 
+NEWY    ATLA    100mbit 0.1ms  	0.1ms
+NEWY    ZURI    100mbit 0.01ms 	0.01ms 
+ATLA    ZURI    100mbit 0.1ms  	0.1ms
 ```
 Below is the description of each column:
 
@@ -71,7 +72,7 @@ Below is the description of each column:
 * **C2:** Name of the router at the other end of the link.
 * **C3:** The throughput of the link.
 * **C4:** The delay of the link.
-
+* **C5:** Link Buffer.
 
 
 **[1.]** ETH Zürich Mini-Internet project GitHub wiki. Retrieved from https://github.com/nsg-ethz/mini_internet_project/wiki
