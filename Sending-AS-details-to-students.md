@@ -15,6 +15,7 @@ your own network.
 Your network number (AS number) is: {{AS}}
 
 To access the mini-internet server (and your AS), use the following command:
+
 ssh root@mini.cms.waikato.ac.nz -p {{Port}}
 
 Your SSH password is: {{SSH}}
