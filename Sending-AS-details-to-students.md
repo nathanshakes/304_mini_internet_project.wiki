@@ -6,21 +6,29 @@ Email Template:
 
 Subject:
 COMPX304 mini-internet access instructions and password
+
 Body:
 Hi {{First name}},
+
 For your COMPX304 networking labs and assignments, you will be managing
 your own network.
 Your network number (AS number) is: {{AS}}
+
 To access the mini-internet server (and your AS), use the following command:
 ssh root@mini.cms.waikato.ac.nz -p {{Port}}
+
 Your SSH password is: {{SSH}}
 Please do not share this password with anyone else.
 I recommend setting up SSH-keys for easy access without having to input the password
 each time, see the instructions in part D of the first lab.
+
 You can access the server at home, or from the labs. If you are connecting remotely
 then you will need to first connect to the Linux labs
 (ssh <username>@linux-labs.cms.waikato.ac.nz).
+
 If you have any problems, please let me know at _YourEmail_
+
 Good luck with your labs and assignments.
+
 Cheers,
 _YourName_.
