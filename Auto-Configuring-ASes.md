@@ -1,0 +1,2 @@
+ASes can be auto-configured if they aren't being assigned to students. This is a good idea as it gives the students other configured ASes that they can establish BGP connections with to verify that their configuration works. First edit utils/autoconfiguration/configure_as.sh, change the platform directory and the ASes to configure, then run:
+`sudo ./utils/autoconfiguration/configure_as.sh`
